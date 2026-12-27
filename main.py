@@ -1,0 +1,1 @@
+print('Kitchen Black Opium (inspired-by, not edible perfume): warm 100ml neutral vodka-free carrier oil, stir in 1 tsp vanilla extract, 1/2 tsp strong coffee, a pinch of cinnamon, 2 drops orange zest oil and 1 drop patchouli if available; rest 48 hours, shake, dab on a cotton ball for scent only. Sweet coffee-vanilla warmth with a spicy sparkle.')
